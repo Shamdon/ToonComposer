@@ -157,7 +157,7 @@ packaging==24.2
     #   transformers
 pandas==2.3.1
     # via gradio
-pillow==10.4.0
+pillow==12.2.0
     # via
     #   -r requirements.in
     #   gradio
